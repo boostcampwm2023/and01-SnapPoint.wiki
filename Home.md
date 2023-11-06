@@ -204,9 +204,9 @@ UiState는 stateflow로 구현합니다.
 
 패키지 - 기능 기획 이후 결정
 
-## Kotlin
+### Kotlin
 
-### **변수**
+#### **변수**
 
 - 타입 명시하기
 - 카멜 케이스
@@ -214,7 +214,7 @@ UiState는 stateflow로 구현합니다.
 - ex) productList (x) products (o)
 - private val로 선언. 필요할 때 스코프 조절
 
-### **함수**
+#### **함수**
 
 - 동사
 - compose 함수를 제외, 카멜케이스
@@ -228,20 +228,20 @@ UiState는 stateflow로 구현합니다.
 - fetch - remote
 - load - local
 
-### **클래스**
+#### **클래스**
 
 - 파스칼 케이스
 
-### ******상수******
+#### ******상수******
 
 - upper snake case
 - 화면에 보이는 가를 기준으로 string.xml에 분리.
 
-### **scope함수**
+#### **scope함수**
 
 - it, this 지양
 
-### **if문**
+#### **if문**
 
 - else if 사용 금지. when으로 변환.
 - else도 지양 고려. 중괄호 무조건 쓰기.
