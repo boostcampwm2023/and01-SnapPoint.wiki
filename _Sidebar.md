@@ -30,8 +30,7 @@
 - [[2023‐12‐07] 스크럼](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9012%E2%80%9007%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[2023‐12‐11] 스크럼](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9012%E2%80%9011%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[2023‐12‐12] 스크럼 및 발표 자료 준비](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9012%E2%80%9012%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-%EC%A4%80%EB%B9%84)
-- [[2023‐12‐12] 스크럼 및 발표 피드백](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9012%E2%80%9012%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1)
-
+- [[2023‐12‐13] 스크럼 및 발표 피드백](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9012%E2%80%9013%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%8F-%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1)
 # 팀 회고, 개인 회고
 - [[2023‐11‐10] 팀 회고, 개인 회고](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9010%5D-%ED%8C%80-%ED%9A%8C%EA%B3%A0,-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 - [[2023‐11‐17] 팀회고, 개인 회고](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9017%5D-%ED%8C%80%ED%9A%8C%EA%B3%A0,-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
