@@ -21,7 +21,6 @@
 - [[2023‐11‐23] 스크럼 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9023%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [[2023‐11‐27] 스크럼 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9027%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [[2023‐11‐28] 스크럼 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9028%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
-- [[2023‐11‐28] 스크럼 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9028%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [[2023‐11‐29] 스크럼 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9029%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [[2023‐11‐30] 스크럼 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9030%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [[2023‐12‐04] 스크럼](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9012%E2%80%9004%5D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
