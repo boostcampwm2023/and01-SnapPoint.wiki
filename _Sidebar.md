@@ -25,6 +25,8 @@
 - [[기술 공유] Android 라이브러리 비교](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Android-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B9%84%EA%B5%90)
 - [[기술 공유] Android Project CD 적용](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Android-Project-CD-%EC%A0%81%EC%9A%A9)
 - [[기술 공유] Google Maps SDK](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Google-Maps-SDK)
+- [[기술 공유] 마커 렌더링](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-%EB%A7%88%EC%BB%A4-%EB%A0%8C%EB%8D%94%EB%A7%81)
+
 ## Backend
 - [[기술 공유] Infrstructure as Code 도구 테라폼](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Infrstructure-as-Code-%EB%8F%84%EA%B5%AC-%ED%85%8C%EB%9D%BC%ED%8F%BC)
 - [[기술 공유] Redis란??](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Redis%EB%9E%80%3F%3F)
