@@ -288,13 +288,13 @@ async listMultipartUploads(bucket: string) {
 
 ### 참고자료
 
-- [[Spring Boot에서 S3에 파일을 업로드하는 세 가지 방법](https://techblog.woowahan.com/11392/)](https://techblog.woowahan.com/11392/)
+- [Spring Boot에서 S3에 파일을 업로드하는 세 가지 방법](https://techblog.woowahan.com/11392/)
 - https://github.com/expressjs/multer
 - https://docs.nestjs.com/techniques/file-upload
 - https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/userguide/mpuoverview.html
-- [[멀티파트 업로드 생성](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CreateMultipartUpload.html)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CreateMultipartUpload.html)
-- [[부분 업로드](https://docs.aws.amazon.com/AmazonS3/latest/API/API_UploadPart.html)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_UploadPart.html)
-- [[부분 업로드(복사)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_UploadPartCopy.html)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_UploadPartCopy.html)
-- [[멀티파트 업로드 완료](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CompleteMultipartUpload.html)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CompleteMultipartUpload.html)
-- [[멀티파트 업로드 중단](https://docs.aws.amazon.com/AmazonS3/latest/API/API_AbortMultipartUpload.html)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_AbortMultipartUpload.html)
+- [멀티파트 업로드 생성](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CreateMultipartUpload.html)
+- [부분 업로드](https://docs.aws.amazon.com/AmazonS3/latest/API/API_UploadPart.html)
+- [부분 업로드(복사)](https://docs.aws.amazon.com/AmazonS3/latest/API/API_UploadPartCopy.html)
+- [멀티파트 업로드 완료](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CompleteMultipartUpload.html)
+- [멀티파트 업로드 중단](https://docs.aws.amazon.com/AmazonS3/latest/API/API_AbortMultipartUpload.html)
 - https://docs.aws.amazon.com/ko_kr/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html
