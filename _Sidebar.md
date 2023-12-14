@@ -7,6 +7,17 @@
 - [기술적 도전 ‐ Android](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Android)
 - [기술적 도전 ‐ Backend](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Backend)
 
+# 기술 공유
+
+## Android
+- 
+## Backend
+- [[기술 공유] Clean Agile](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Clean-Agile)
+- [[기술 공유] Infrstructure as Code 도구 테라폼](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Infrstructure-as-Code-%EB%8F%84%EA%B5%AC-%ED%85%8C%EB%9D%BC%ED%8F%BC)
+- [[기술 공유] Redis란??](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Redis%EB%9E%80%3F%3F)
+- [[기술 공유] Redis를 이용한 캐싱](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BA%90%EC%8B%B1)
+- [[기술 공유] NestJS S3 대용량 파일 업로드 (with PreSigned URL, S3 MultiPart Upload)](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-NestJS-S3-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C-(with-PreSigned-URL,-S3-MultiPart-Upload))
+
 # 스크럼
 - [[2023‐11‐06] 목표 설정](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9006%5D-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95)
 - [[2023‐11‐07] 기능 회의](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B2023%E2%80%9011%E2%80%9007%5D-%EA%B8%B0%EB%8A%A5-%ED%9A%8C%EC%9D%98)
