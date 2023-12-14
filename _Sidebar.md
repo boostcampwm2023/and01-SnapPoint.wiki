@@ -17,7 +17,7 @@
 - [[기술 공유] Redis를 이용한 캐싱](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%BA%90%EC%8B%B1)
 - [[기술 공유] NestJS S3 대용량 파일 업로드 (with PreSigned URL, S3 MultiPart Upload)](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-NestJS-S3-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C-(with-PreSigned-URL,-S3-MultiPart-Upload))
 
-# 회의록
+# 📖회의록📖
 <details>
 <summary>스크럼</summary>
 <div>
