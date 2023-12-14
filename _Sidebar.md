@@ -12,6 +12,7 @@
 ### Backend 기술적 도전
 - [기술적 도전 ‐ Backend](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Backend)
 - [DDD Layered Architecture](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/DDD-Layered-Architecture)
+- [메세지 큐 기반 Adaptive Streaming](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EB%A9%94%EC%84%B8%EC%A7%80-%ED%81%90-%EA%B8%B0%EB%B0%98-Adaptive-Streaming)
 
 # 🤖기술 공유🤖
 
