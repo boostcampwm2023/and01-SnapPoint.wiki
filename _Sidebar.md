@@ -11,6 +11,7 @@
 - [경로가 전부 보이도록 Zoom Level 조정](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B2%BD%EB%A1%9C%EA%B0%80-%EC%A0%84%EB%B6%80-%EB%B3%B4%EC%9D%B4%EB%8F%84%EB%A1%9D-Zoom-Level-%EC%A1%B0%EC%A0%95)
 - [게시글 작성 로직](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1-%EB%A1%9C%EC%A7%81)
 - [이미지 최적화](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [마커 최적화](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EB%A7%88%EC%BB%A4-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ### Backend 기술적 도전
 - [DDD Layered Architecture](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/DDD-Layered-Architecture)
