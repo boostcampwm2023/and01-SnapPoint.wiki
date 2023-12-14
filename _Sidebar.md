@@ -9,6 +9,8 @@
 # 🤖기술 공유🤖
 
 ## Android
+- [[기술 공유] Android 라이브러리 비교](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Android-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B9%84%EA%B5%90)
+- [[기술 공유] 마커 최적화](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-%EB%A7%88%EC%BB%A4-%EC%B5%9C%EC%A0%81%ED%99%94)
 - 
 ## Backend
 - [[기술 공유] Clean Agile](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Clean-Agile)
