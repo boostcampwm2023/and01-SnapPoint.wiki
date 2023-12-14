@@ -1,6 +1,6 @@
 # ****NestJS S3 대용량 파일 업로드 (with PreSigned URL, S3 MultiPart Upload)****
 
-[[Feature(#58): 동영상, 이미지 업로드 구현 by joojae02 · Pull Request #226 · boostcampwm2023/and01-SnapPoint](https://github.com/boostcampwm2023/and01-SnapPoint/pull/226)](https://github.com/boostcampwm2023/and01-SnapPoint/pull/226)
+[Feature(#58): 동영상, 이미지 업로드 구현 by joojae02 · Pull Request #226 · boostcampwm2023/and01-SnapPoint](https://github.com/boostcampwm2023/and01-SnapPoint/pull/226)
 
 # 대용량 파일 업로드
 
@@ -13,7 +13,7 @@
 3. 저장한 파일의 url 반환
 
 요런 흐름으로 파일 업로드를 진행했다
-그리고 NestJS 파일 업로드 [[공식 문서](https://docs.nestjs.com/techniques/file-upload)](https://docs.nestjs.com/techniques/file-upload)에 있는 `multer`를 사용해서 구현했다
+그리고 NestJS 파일 업로드 [공식 문서](https://docs.nestjs.com/techniques/file-upload)에 있는 `multer`를 사용해서 구현했다
 
 ### 문제점
 
@@ -48,7 +48,7 @@
 ### S3 MultiPart 업로드
 
 사실상 요거 할라고 위에서 막 말했던 건데
-[[공식 문서](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html)
+[공식 문서](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html)
 
 !https://i.imgur.com/Uel75bc.png
 
