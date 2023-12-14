@@ -1,4 +1,5 @@
 # 🚩SnapPoint🚩
+- [주요 기능](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 - [그라운드 룰](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [피그마](https://www.notion.so/7b09fc51b75d453db6bcedab1ec55f1a?pvs=4)
