@@ -1,10 +1,10 @@
 # 🚩SnapPoint🚩
-- [👋 그라운드 룰 👋](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [🏷️ 코딩 컨벤션](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [🎨 피그마](https://www.notion.so/7b09fc51b75d453db6bcedab1ec55f1a?pvs=4)
-- [📕 api 문서](https://app.swaggerhub.com/apis-docs/TAKENY1998/snap-point_api/1.0)
-- [🧑‍💻 기술적 도전 ‐ Android](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Android)
-- [🧑‍💻 기술적 도전 ‐ Backend](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Backend)
+- [그라운드 룰](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [코딩 컨벤션](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [피그마](https://www.notion.so/7b09fc51b75d453db6bcedab1ec55f1a?pvs=4)
+- [api 문서](https://app.swaggerhub.com/apis-docs/TAKENY1998/snap-point_api/1.0)
+- [기술적 도전 ‐ Android](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Android)
+- [기술적 도전 ‐ Backend](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Backend)
 
 # 🤖기술 공유🤖
 
