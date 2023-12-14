@@ -22,7 +22,7 @@
 ## Android
 - [[기술 공유] Clean Agile](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Clean-Agile)
 - [[기술 공유] Android 라이브러리 비교](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Android-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B9%84%EA%B5%90)
-
+- [[기술 공유] Android Project CD 적용](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Android-Project-CD-%EC%A0%81%EC%9A%A9)
 ## Backend
 - [[기술 공유] Infrstructure as Code 도구 테라폼](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Infrstructure-as-Code-%EB%8F%84%EA%B5%AC-%ED%85%8C%EB%9D%BC%ED%8F%BC)
 - [[기술 공유] Redis란??](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-Redis%EB%9E%80%3F%3F)
