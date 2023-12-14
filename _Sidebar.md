@@ -10,9 +10,9 @@
 - [Room을 사용하여 로컬 데이터베이스에 게시글 저장](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/Room%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-%EB%A1%9C%EC%BB%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%97%90-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A0%80%EC%9E%A5) 
 
 ### Backend 기술적 도전
-- [기술적 도전 ‐ Backend](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Backend)
 - [DDD Layered Architecture](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/DDD-Layered-Architecture)
 - [메세지 큐 기반 Adaptive Streaming](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EB%A9%94%EC%84%B8%EC%A7%80-%ED%81%90-%EA%B8%B0%EB%B0%98-Adaptive-Streaming)
+- [Redis를 이용한 Caching](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-Caching)
 
 # 🤖기술 공유🤖
 
