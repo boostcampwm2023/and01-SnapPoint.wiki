@@ -6,6 +6,7 @@
 - [api 문서](https://app.swaggerhub.com/apis-docs/TAKENY1998/snap-point_api/1.0)
 ### Android 기술적 도전
 - [기술적 도전 ‐ Android](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Android)
+- [[기술적 도전] Room을 사용하여 로컬 데이터베이스에 게시글 저장](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%5B%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84%5D-Room%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-%EB%A1%9C%EC%BB%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%97%90-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A0%80%EC%9E%A5)
 ### Backend 기술적 도전
 - [기술적 도전 ‐ Backend](https://github.com/boostcampwm2023/and01-SnapPoint/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%E2%80%90-Backend)
 
