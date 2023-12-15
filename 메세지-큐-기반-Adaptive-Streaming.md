@@ -16,7 +16,9 @@
     - **패키징: 10초 단위로 동영상을 분할**하고, 정보를 엮는 플레이리스트 파일을 만들어요.
 
 ![비동기식 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/0ee27678-acdf-46d7-8d30-543fa2191f87)
+
 ![RabbitMQ_여러개 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/687363e9-ee70-452d-b7c9-9d20023713b4)
+
 
 **RabbitMQ 메시지 브로커로 요청을 중개했어요.**
 
