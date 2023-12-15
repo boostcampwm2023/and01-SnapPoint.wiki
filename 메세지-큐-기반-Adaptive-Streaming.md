@@ -17,6 +17,7 @@
 
 ![비동기식 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/0ee27678-acdf-46d7-8d30-543fa2191f87)
 ![RabbitMQ_여러개 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/687363e9-ee70-452d-b7c9-9d20023713b4)
+
 **RabbitMQ 메시지 브로커로 요청을 중개했어요.**
 
 - 동영상 작업은 매우 부하가 큰 작업이고, 작업이 실패하는 경우도 많아요.
@@ -27,6 +28,7 @@
 
 ---
 ![스트리밍_완료 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/90520bbe-3623-4409-9bbc-6a19217ff1ab)
+
 **동영상을 비동기식으로 처리해요.**
 
 - 작업을 요청자(파일API)와 작업자(미디어 처리 인스턴스)가 비동기식으로 동영상 처리를 수행해요.
