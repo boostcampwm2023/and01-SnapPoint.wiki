@@ -6,8 +6,7 @@
 ## 내가 수행한 것들
 
 ---
-
-![스트리밍_이란.drawio.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ef0df328-0fa5-499a-b8d3-9068a1c13e05/4956378a-4234-4e4d-8f4d-6ee95b1dff16/%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%E1%84%86%E1%85%B5%E1%86%BC_%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A1%E1%86%AB.drawio.png)
+![스트리밍_이란 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/f1b9c305-a17a-4c1e-bc76-62de65bf97aa)
 
 **동영상을 따로 처리하는 서버를 만들었어요.**
 
@@ -16,10 +15,8 @@
     - **트랜스코딩:** 영상을 H.264 코덱으로 바꾸고, **여러 해상도(360P, 480P, 720P)로 변환**해요.
     - **패키징: 10초 단위로 동영상을 분할**하고, 정보를 엮는 플레이리스트 파일을 만들어요.
 
-![비동기식.drawio.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ef0df328-0fa5-499a-b8d3-9068a1c13e05/b55442be-9f0f-41c4-a9ab-d376d9eec751/%E1%84%87%E1%85%B5%E1%84%83%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B5%E1%84%89%E1%85%B5%E1%86%A8.drawio.png)
-
-![RabbitMQ_여러개.drawio.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ef0df328-0fa5-499a-b8d3-9068a1c13e05/50f17ac3-a19c-4507-bac7-e32526d10d96/RabbitMQ_%E1%84%8B%E1%85%A7%E1%84%85%E1%85%A5%E1%84%80%E1%85%A2.drawio.png)
-
+![비동기식 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/0ee27678-acdf-46d7-8d30-543fa2191f87)
+![RabbitMQ_여러개 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/687363e9-ee70-452d-b7c9-9d20023713b4)
 **RabbitMQ 메시지 브로커로 요청을 중개했어요.**
 
 - 동영상 작업은 매우 부하가 큰 작업이고, 작업이 실패하는 경우도 많아요.
@@ -29,9 +26,7 @@
 ## 얻은 결과물
 
 ---
-
-![스트리밍_완료.drawio.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ef0df328-0fa5-499a-b8d3-9068a1c13e05/128dd1c1-0450-4e69-b8f1-e5d9b0a4cc30/%E1%84%89%E1%85%B3%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%E1%84%86%E1%85%B5%E1%86%BC_%E1%84%8B%E1%85%AA%E1%86%AB%E1%84%85%E1%85%AD.drawio.png)
-
+![스트리밍_완료 drawio (1)](https://github.com/boostcampwm2023/and01-SnapPoint/assets/89298198/90520bbe-3623-4409-9bbc-6a19217ff1ab)
 **동영상을 비동기식으로 처리해요.**
 
 - 작업을 요청자(파일API)와 작업자(미디어 처리 인스턴스)가 비동기식으로 동영상 처리를 수행해요.
